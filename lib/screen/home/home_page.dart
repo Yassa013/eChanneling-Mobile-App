@@ -1,6 +1,7 @@
 // lib/screen/home/home_page.dart
 import 'package:flutter/material.dart';
 import '../profile/profile_page.dart'; // Import the profile page
+import '../appointments/my_appointments_page.dart'; // Import the appointments page
 
 class HomePage extends StatefulWidget {
   final String userName;
@@ -395,6 +396,12 @@ class _HomePageState extends State<HomePage> {
           Navigator.push(
             context,
             MaterialPageRoute(builder: (context) => const ProfilePage()),
+          );
+        } else if (index == 3) {
+          // Navigate to Appointments page
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => const MyAppointmentsPage()),
           );
         } else {
           setState(() => _selectedIndex = index);
